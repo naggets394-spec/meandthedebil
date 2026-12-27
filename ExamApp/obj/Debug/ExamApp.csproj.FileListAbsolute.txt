@@ -1,0 +1,17 @@
+C:\учебная\проги\ExamApp\ExamApp\bin\Debug\ExamApp.exe.config
+C:\учебная\проги\ExamApp\ExamApp\bin\Debug\ExamApp.exe
+C:\учебная\проги\ExamApp\ExamApp\bin\Debug\ExamApp.pdb
+C:\учебная\проги\ExamApp\ExamApp\obj\Debug\ExamApp.csproj.AssemblyReference.cache
+C:\учебная\проги\ExamApp\ExamApp\obj\Debug\MainWindow.g.cs
+C:\учебная\проги\ExamApp\ExamApp\obj\Debug\App.g.cs
+C:\учебная\проги\ExamApp\ExamApp\obj\Debug\ExamApp_MarkupCompile.cache
+C:\учебная\проги\ExamApp\ExamApp\obj\Debug\ExamApp_MarkupCompile.lref
+C:\учебная\проги\ExamApp\ExamApp\obj\Debug\MainWindow.baml
+C:\учебная\проги\ExamApp\ExamApp\obj\Debug\ExamApp.g.resources
+C:\учебная\проги\ExamApp\ExamApp\obj\Debug\ExamApp.Properties.Resources.resources
+C:\учебная\проги\ExamApp\ExamApp\obj\Debug\ExamApp.csproj.GenerateResource.cache
+C:\учебная\проги\ExamApp\ExamApp\obj\Debug\ExamApp.csproj.CoreCompileInputs.cache
+C:\учебная\проги\ExamApp\ExamApp\obj\Debug\ExamApp.exe
+C:\учебная\проги\ExamApp\ExamApp\obj\Debug\ExamApp.pdb
+C:\учебная\проги\ExamApp\ExamApp\obj\Debug\TableWindow.g.cs
+C:\учебная\проги\ExamApp\ExamApp\obj\Debug\TableWindow.baml
